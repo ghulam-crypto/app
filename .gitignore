@@ -1,0 +1,18 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Room schema exports (kept in VCS is optional; comment out if you want them tracked)
+# app/schemas/
+
+# Keystores - never commit real signing keys
+*.jks
+*.keystore
+release.keystore
